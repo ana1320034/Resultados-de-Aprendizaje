@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Biblioteca multimedia · Resultados de Aprendizaje: del diseño al aula</title>
+</head>
+<body style="margin:0;background:#0b1120;font-family:'Segoe UI',Arial,sans-serif;color:#ffffff">
+<div style="max-width:900px;margin:0 auto;padding:40px 20px 80px">
+
+  <h1 style="color:#f2c314;font-size:28px;margin:0 0 8px">Resultados de Aprendizaje: del diseño al aula</h1>
+  <p style="font-size:16px;color:#cbd5e1;margin:0 0 30px">Biblioteca multimedia del curso · Infografías, presentaciones y materiales descargables por módulo</p>
+
+  <div id="modulos"></div>
+
+  <p style="font-size:13px;color:#64748b;margin-top:40px;border-top:1px solid #1f2937;padding-top:16px">
+    Material del curso "Resultados de Aprendizaje: del diseño al aula". Uso exclusivo de estudiantes matriculados. Todos los derechos reservados.
+  </p>
+</div>
+
+<script>
+const MODULOS = [
+  [1, "Del enseñar al aprender: qué son (y qué no son) los resultados de aprendizaje"],
+  [2, "Redactar resultados de aprendizaje con precisión"],
+  [3, "Elegir el verbo justo: taxonomías al servicio de la redacción"],
+  [4, "Llevar los resultados al aula: el alineamiento constructivo de Biggs"],
+  [5, "¿Se logró el resultado? Evaluar con evidencias auténticas"],
+  [6, "Proyecto integrador: mi curso alineado"],
+];
+document.getElementById("modulos").innerHTML = MODULOS.map(([n, t]) => `
+  <div style="background:#111827;border-radius:12px;padding:20px 22px;margin:0 0 16px">
+    <h2 style="color:#f2c314;font-size:18px;margin:0 0 12px">Módulo ${n}. ${t}</h2>
+    <ul style="margin:0;padding-left:20px;font-size:15px;line-height:2">
+      <li><a href="infografias/modulo-${n}-infografia.png" style="color:#93c5fd">🖼️ Infografía del módulo</a></li>
+      <li><a href="presentaciones/modulo-${n}-presentacion.pdf" style="color:#93c5fd">📊 Presentación (PDF)</a></li>
+      <li><a href="materiales/modulo-${n}-materiales.docx" style="color:#93c5fd">📎 Materiales complementarios (Word)</a></li>
+      <li><a href="materiales/modulo-${n}-prompt-retroalimentacion-IA.md" style="color:#93c5fd">🤖 Prompt de retroalimentación con IA</a></li>
+    </ul>
+  </div>`).join("");
+</script>
+</body>
+</html>
