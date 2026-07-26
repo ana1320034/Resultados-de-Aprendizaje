@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Marcos de cualificación y guías por país · Resultados de Aprendizaje</title>
+</head>
+<body style="margin:0;background:#0b1120;font-family:'Segoe UI',Arial,sans-serif">
+<div style="max-width:860px;margin:0 auto;padding:40px 20px 80px;color:#ffffff">
+
+  <p style="color:#94a3b8;font-size:14px;margin:0 0 6px">Resultados de Aprendizaje: del diseño al aula · Módulo 1</p>
+  <h1 style="color:#f2c314;font-size:28px;margin:0 0 10px">Marcos de cualificación y guías oficiales por país</h1>
+  <p style="font-size:16px;line-height:1.6;color:#e2e8f0;margin:0 0 26px">Esta página reúne los documentos que necesita para responder la pregunta de la Clase 4: <strong>¿qué exige sobre resultados de aprendizaje el marco que aplica a su institución?</strong></p>
+
+  <div style="background:#1f2937;border-left:4px solid #f2c314;padding:18px 20px;border-radius:10px;margin:0 0 30px">
+    <p style="margin:0 0 10px;font-size:16px"><strong>Cómo usar esta página (3 pasos)</strong></p>
+    <ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.8;color:#e2e8f0">
+      <li>Busque abajo <strong>su país</strong> (si el suyo no aparece, use el apartado «Si su país no está en la lista»).</li>
+      <li>Abra <strong>uno solo</strong> de los documentos de su país y busque en él qué dice sobre resultados de aprendizaje. No necesita leerlo completo: use el buscador del documento (Ctrl+F) con las palabras «resultado de aprendizaje».</li>
+      <li>Anote en dos o tres líneas <strong>qué exige</strong> ese marco. Con eso ya tiene lista la sección (c) de su evidencia del módulo.</li>
+    </ol>
+    <p style="margin:14px 0 0;font-size:15px;color:#fbbf24"><strong>Cuando termine:</strong> cierre esta pestaña del navegador y volverá automáticamente a su clase en el curso.</p>
+  </div>
+
+  <div id="paises"></div>
+
+  <div style="background:#111827;border:1px solid #374151;padding:20px;border-radius:12px;margin:30px 0">
+    <h2 style="color:#f2c314;font-size:19px;margin:0 0 10px">Si su país no está en la lista</h2>
+    <p style="font-size:15px;line-height:1.7;color:#e2e8f0;margin:0 0 10px">Haga una de estas dos cosas, la que le resulte más fácil:</p>
+    <ol style="font-size:15px;line-height:1.8;color:#e2e8f0;margin:0;padding-left:20px">
+      <li>Busque en internet: <em>«resultados de aprendizaje» + el nombre de su ministerio o agencia de calidad</em> (por ejemplo: «resultados de aprendizaje Ministerio de Educación Perú»).</li>
+      <li>O revise el <strong>documento interno de su propia institución</strong>: el modelo pedagógico, el reglamento académico o la guía de diseño curricular. Muchas veces la exigencia está ahí y es la que de verdad le aplica.</li>
+    </ol>
+  </div>
+
+  <div style="background:#1f2937;border-left:4px solid #35b26b;padding:18px 20px;border-radius:10px;margin:0 0 20px">
+    <p style="margin:0 0 8px;font-size:16px"><strong>¿No encuentra nada de su país o institución?</strong></p>
+    <p style="margin:0;font-size:15px;line-height:1.7;color:#e2e8f0">No es un problema: escriba en su evidencia que su institución aún no ha adoptado un marco explícito y use como referencia una de las guías generales de esta página. Esa también es una respuesta válida y honesta — y de hecho es la situación de muchas instituciones.</p>
+  </div>
+
+  <p style="font-size:13px;color:#64748b;margin-top:36px;border-top:1px solid #1f2937;padding-top:16px;line-height:1.6">
+    Los documentos enlazados son de acceso público y pertenecen a sus respectivas instituciones y agencias. Se citan aquí únicamente como referencia académica para el estudio del curso; su mención no implica aval, respaldo ni certificación de este curso por parte de dichas entidades.
+  </p>
+</div>
+
+<script>
+const PAISES = [
+  ["🇪🇸 España", [
+    ["ANECA — Agencia Nacional de Evaluación de la Calidad y Acreditación", "https://www.aneca.es", "Sitio oficial. Busque en su sección de publicaciones la guía de apoyo para la redacción de resultados de aprendizaje."],
+    ["Guía de apoyo para la redacción, puesta en práctica y evaluación de los resultados de aprendizaje (Universidad Nebrija)", "https://www.nebrija.com/unidad-tecnica-de-calidad-nebrija/pdf/guia-apoyo-resultados-aprendizaje.pdf", "PDF. La más práctica para empezar: explica qué pide el marco español y cómo se redactan."],
+  ]],
+  ["🇨🇴 Colombia", [
+    ["Ministerio de Educación Nacional", "https://www.mineducacion.gov.co", "Sitio oficial. Los resultados de aprendizaje son exigencia del registro calificado (Decreto 1330 de 2019)."],
+    ["Resultados de aprendizaje en Colombia: definición y ejemplos", "https://eservicioseducativos.com/resultados-aprendizaje-colombia-definicion-y-ejemplos/", "Página web. Resumen claro de qué exige la normativa colombiana, con ejemplos."],
+    ["Guía de formulación de resultados de aprendizaje (UDES)", "https://udes.edu.co/images/micrositios/ense%C3%B1anza/gestion-curricular/guia-resultados-aprendizaje.pdf", "PDF institucional que aplica la normativa colombiana."],
+    ["¿Cuál es la diferencia entre resultados de aprendizaje esperados y objetivos del curso? (Universidad de los Andes)", "https://educacion.uniandes.edu.co/sites/default/files/rae_y_objetivos_de_curso.pdf", "PDF breve. Útil también para la sección (b) de su evidencia."],
+  ]],
+  ["🇨🇷 Costa Rica y Centroamérica", [
+    ["Guía de trabajo para el planteamiento de resultados de aprendizaje — Marco Nacional de Cualificaciones para Carreras de Educación (CONARE)", "https://repositorio.conare.ac.cr/bitstreams/c6f0739d-bc97-41e3-bd69-45e76d56306d/download", "PDF. El marco específico para carreras de educación, con sus cinco descriptores."],
+    ["Anexo: verbos sugeridos para la redacción de resultados de aprendizaje (UNED Costa Rica)", "https://multimedia.uned.ac.cr/pem/libros/guia-pace-asignaturas/back-matter/anexo-3-verbos-sugeridos-para-la-redaccion-de-resultados-de-aprendizaje/", "Página web. Le servirá también en el Módulo 2."],
+  ]],
+];
+
+document.getElementById("paises").innerHTML = PAISES.map(([pais, docs]) => `
+  <div style="background:#111827;border-radius:12px;padding:20px 22px;margin:0 0 16px">
+    <h2 style="color:#f2c314;font-size:19px;margin:0 0 14px">${pais}</h2>
+    ${docs.map(([t, u, d]) => `
+      <div style="margin:0 0 16px">
+        <p style="margin:0 0 4px;font-size:15px"><a href="${u}" target="_blank" rel="noopener" style="color:#93c5fd;font-weight:600">${t} ↗</a></p>
+        <p style="margin:0;font-size:14px;color:#94a3b8;line-height:1.5">${d}</p>
+      </div>`).join("")}
+  </div>`).join("");
+</script>
+</body>
+</html>
